@@ -1800,3 +1800,13 @@ data,agente,ticker,acao,preco_entrada,stop,alvo,racio,confianca,razao,valor_apos
 2026-11-27,controlo-moeda-ao-ar,SMCI,COMPRA,23.76,20.6711,33.0268,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
 2026-11-27,controlo-moeda-ao-ar,TER,COMPRA,222.96,189.516,323.292,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
 2026-11-27,controlo-moeda-ao-ar,COIN,COMPRA,107.04,96.6764,138.1309,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
+2026-11-30,momentum-simples,AMZN,COMPRA,258.74,243.6277,304.077,3.0,0.55,preço 1.4% acima da média de 50 dias,1000.0,1.0,0.05
+2026-11-30,momentum-2-1,AMZN,COMPRA,258.74,243.6277,288.9647,2.0,0.55,preço 1.4% acima da média de 50 dias,1000.0,1.0,0.05
+2026-11-30,momentum-5-1,AMZN,COMPRA,258.74,243.6277,334.3017,5.0,0.55,preço 1.4% acima da média de 50 dias,1000.0,1.0,0.05
+2026-11-30,momentum-com-teto,AMZN,COMPRA,258.74,243.6277,304.077,3.0,0.55,"preço 1.4% acima da média de 50 dias, dentro do teto de 15%",1000.0,1.0,0.05
+2026-11-30,momentum-simples,COP,COMPRA,138.48,132.4961,156.4316,3.0,0.55,preço 1.3% acima da média de 50 dias,1000.0,1.0,0.05
+2026-11-30,momentum-2-1,COP,COMPRA,138.48,132.4961,150.4477,2.0,0.55,preço 1.3% acima da média de 50 dias,1000.0,1.0,0.05
+2026-11-30,momentum-5-1,COP,COMPRA,138.48,132.4961,168.3993,5.0,0.55,preço 1.3% acima da média de 50 dias,1000.0,1.0,0.05
+2026-11-30,momentum-com-teto,COP,COMPRA,138.48,132.4961,156.4316,3.0,0.55,"preço 1.3% acima da média de 50 dias, dentro do teto de 15%",1000.0,1.0,0.05
+2026-11-30,sazonalidade,TSLA,COMPRA,413.73,374.092,532.6441,3.0,0.55,mês 11 não está entre os 4 piores historicamente (+4.78% de média),1000.0,1.0,0.05
+2026-11-30,controlo-moeda-ao-ar,SNDK,COMPRA,89.83,76.3555,130.2535,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
