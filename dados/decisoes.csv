@@ -1846,3 +1846,15 @@ data,agente,ticker,acao,preco_entrada,stop,alvo,racio,confianca,razao,valor_apos
 2026-12-03,momentum-simples,TSLA,COMPRA,424.76,384.6629,545.0514,3.0,0.55,preço 11.3% acima da média de 50 dias,1000.0,1.0,0.05
 2026-12-03,controlo-sempre-compra,TSLA,COMPRA,424.76,384.6629,545.0514,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
 2026-12-03,controlo-moeda-ao-ar,COIN,COMPRA,97.38,88.5308,123.9275,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
+2026-12-04,contrarian,MSFT,COMPRA,450.0,435.2083,494.3752,3.0,0.55,preço 12.8% abaixo da média de 50 dias,1000.0,1.0,0.05
+2026-12-04,controlo-sempre-compra,MSFT,COMPRA,450.0,435.2083,494.3752,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-04,controlo-moeda-ao-ar,MSFT,COMPRA,450.0,435.2083,494.3752,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
+2026-12-04,contrarian,NVDA,COMPRA,138.81,117.9885,201.2745,3.0,0.55,preço 28.6% abaixo da média de 50 dias,1000.0,1.0,0.05
+2026-12-04,controlo-sempre-compra,NVDA,COMPRA,138.81,117.9885,201.2745,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-04,controlo-moeda-ao-ar,NVDA,COMPRA,138.81,117.9885,201.2745,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
+2026-12-04,momentum-2-1,MA,COMPRA,668.06,650.9207,702.3387,2.0,0.55,preço 7.1% acima da média de 50 dias,1000.0,1.0,0.05
+2026-12-04,momentum-2-1,PG,COMPRA,175.88,172.4879,182.6642,2.0,0.55,preço 9.1% acima da média de 50 dias,1000.0,1.0,0.05
+2026-12-04,controlo-sempre-compra,PG,COMPRA,175.88,172.4879,186.0564,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-04,controlo-moeda-ao-ar,VZ,COMPRA,48.45,47.4694,51.3918,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
+2026-12-04,contrarian,COIN,COMPRA,91.32,83.4706,114.8682,3.0,0.55,preço 38.5% abaixo da média de 50 dias,1000.0,1.0,0.05
+2026-12-04,controlo-sempre-compra,COIN,COMPRA,91.32,83.4706,114.8682,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
