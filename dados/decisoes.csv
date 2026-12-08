@@ -1858,3 +1858,10 @@ data,agente,ticker,acao,preco_entrada,stop,alvo,racio,confianca,razao,valor_apos
 2026-12-04,controlo-moeda-ao-ar,VZ,COMPRA,48.45,47.4694,51.3918,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
 2026-12-04,contrarian,COIN,COMPRA,91.32,83.4706,114.8682,3.0,0.55,preço 38.5% abaixo da média de 50 dias,1000.0,1.0,0.05
 2026-12-04,controlo-sempre-compra,COIN,COMPRA,91.32,83.4706,114.8682,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-07,controlo-moeda-ao-ar,ORCL,COMPRA,94.8,84.9872,124.2385,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
+2026-12-07,controlo-moeda-ao-ar,KO,COMPRA,96.34,94.2772,102.5285,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
+2026-12-07,controlo-sempre-compra,TSLA,COMPRA,368.12,333.7695,471.1714,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-07,controlo-moeda-ao-ar,TSLA,COMPRA,368.12,333.7695,471.1714,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
+2026-12-07,contrarian,BE,COMPRA,195.27,165.9795,283.1415,3.0,0.55,preço 10.5% abaixo da média de 50 dias,1000.0,1.0,0.05
+2026-12-07,controlo-sempre-compra,BE,COMPRA,195.27,165.9795,283.1415,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-07,controlo-moeda-ao-ar,STX,COMPRA,509.63,438.408,723.2961,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
