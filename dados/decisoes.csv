@@ -1873,3 +1873,8 @@ data,agente,ticker,acao,preco_entrada,stop,alvo,racio,confianca,razao,valor_apos
 2026-12-08,momentum-5-1,T,COMPRA,22.89,22.4008,25.336,5.0,0.55,preço 1.4% acima da média de 50 dias,1000.0,1.0,0.05
 2026-12-08,momentum-com-teto,T,COMPRA,22.89,22.4008,24.3576,3.0,0.55,"preço 1.4% acima da média de 50 dias, dentro do teto de 15%",1000.0,1.0,0.05
 2026-12-08,controlo-moeda-ao-ar,BE,COMPRA,188.74,160.429,273.673,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
+2026-12-09,controlo-sempre-compra,PEP,COMPRA,136.46,133.0239,146.7682,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-09,momentum-simples,SBUX,COMPRA,108.08,104.6668,118.3196,3.0,0.55,preço 5.3% acima da média de 50 dias,1000.0,1.0,0.05
+2026-12-09,momentum-com-teto,SBUX,COMPRA,108.08,104.6668,118.3196,3.0,0.55,"preço 5.3% acima da média de 50 dias, dentro do teto de 15%",1000.0,1.0,0.05
+2026-12-09,controlo-sempre-compra,WMT,COMPRA,126.22,123.3395,134.8615,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-09,contrarian,TSLA,COMPRA,349.02,316.9444,445.2468,3.0,0.55,preço 8.7% abaixo da média de 50 dias,1000.0,1.0,0.05
