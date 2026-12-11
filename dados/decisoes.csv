@@ -1878,3 +1878,15 @@ data,agente,ticker,acao,preco_entrada,stop,alvo,racio,confianca,razao,valor_apos
 2026-12-09,momentum-com-teto,SBUX,COMPRA,108.08,104.6668,118.3196,3.0,0.55,"preço 5.3% acima da média de 50 dias, dentro do teto de 15%",1000.0,1.0,0.05
 2026-12-09,controlo-sempre-compra,WMT,COMPRA,126.22,123.3395,134.8615,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
 2026-12-09,contrarian,TSLA,COMPRA,349.02,316.9444,445.2468,3.0,0.55,preço 8.7% abaixo da média de 50 dias,1000.0,1.0,0.05
+2026-12-10,contrarian,CRM,COMPRA,169.42,158.9936,200.6993,3.0,0.55,preço 21.6% abaixo da média de 50 dias,1000.0,1.0,0.05
+2026-12-10,controlo-sempre-compra,CRM,COMPRA,169.42,158.9936,200.6993,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-10,contrarian,JPM,COMPRA,303.18,294.3018,329.8145,3.0,0.55,preço 8.3% abaixo da média de 50 dias,1000.0,1.0,0.05
+2026-12-10,contrarian,BAC,COMPRA,45.32,44.1455,48.8435,3.0,0.55,preço 9.3% abaixo da média de 50 dias,1000.0,1.0,0.05
+2026-12-10,controlo-sempre-compra,BAC,COMPRA,45.32,44.1455,48.8435,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-10,controlo-sempre-compra,JNJ,COMPRA,257.19,249.3035,280.8494,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-10,controlo-moeda-ao-ar,JNJ,COMPRA,257.19,249.3035,280.8494,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
+2026-12-10,controlo-moeda-ao-ar,KO,COMPRA,95.18,93.1002,101.4194,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
+2026-12-10,controlo-sempre-compra,PEP,COMPRA,134.17,130.6899,144.6103,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-10,momentum-simples,SBUX,COMPRA,104.19,100.5061,115.2416,3.0,0.55,preço 1.3% acima da média de 50 dias,1000.0,1.0,0.05
+2026-12-10,momentum-com-teto,SBUX,COMPRA,104.19,100.5061,115.2416,3.0,0.55,"preço 1.3% acima da média de 50 dias, dentro do teto de 15%",1000.0,1.0,0.05
+2026-12-10,controlo-moeda-ao-ar,COST,COMPRA,1066.3199,1044.5877,1131.5164,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
