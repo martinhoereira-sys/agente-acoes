@@ -1890,3 +1890,21 @@ data,agente,ticker,acao,preco_entrada,stop,alvo,racio,confianca,razao,valor_apos
 2026-12-10,momentum-simples,SBUX,COMPRA,104.19,100.5061,115.2416,3.0,0.55,preço 1.3% acima da média de 50 dias,1000.0,1.0,0.05
 2026-12-10,momentum-com-teto,SBUX,COMPRA,104.19,100.5061,115.2416,3.0,0.55,"preço 1.3% acima da média de 50 dias, dentro do teto de 15%",1000.0,1.0,0.05
 2026-12-10,controlo-moeda-ao-ar,COST,COMPRA,1066.3199,1044.5877,1131.5164,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
+2026-12-11,controlo-moeda-ao-ar,AAPL,COMPRA,338.65,330.4203,363.339,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
+2026-12-11,momentum-simples,META,COMPRA,687.34,643.7753,818.0341,3.0,0.55,preço 5.0% acima da média de 50 dias,1000.0,1.0,0.05
+2026-12-11,momentum-2-1,META,COMPRA,687.34,643.7753,774.4694,2.0,0.55,preço 5.0% acima da média de 50 dias,1000.0,1.0,0.05
+2026-12-11,momentum-5-1,META,COMPRA,687.34,643.7753,905.1635,5.0,0.55,preço 5.0% acima da média de 50 dias,1000.0,1.0,0.05
+2026-12-11,momentum-com-teto,META,COMPRA,687.34,643.7753,818.0341,3.0,0.55,"preço 5.0% acima da média de 50 dias, dentro do teto de 15%",1000.0,1.0,0.05
+2026-12-11,controlo-moeda-ao-ar,CRM,COMPRA,164.55,154.3835,195.0495,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
+2026-12-11,contrarian,CVX,COMPRA,198.47,191.5229,219.3114,3.0,0.55,preço 7.7% abaixo da média de 50 dias,1000.0,1.0,0.05
+2026-12-11,controlo-sempre-compra,CVX,COMPRA,198.47,191.5229,219.3114,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-11,controlo-moeda-ao-ar,CVX,COMPRA,198.47,191.5229,219.3114,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
+2026-12-11,contrarian,COP,COMPRA,128.37,123.6718,142.4646,3.0,0.55,preço 7.4% abaixo da média de 50 dias,1000.0,1.0,0.05
+2026-12-11,controlo-sempre-compra,COP,COMPRA,128.37,123.6718,142.4646,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-11,momentum-simples,COST,COMPRA,1048.88,1026.2057,1116.9028,3.0,0.55,preço 3.3% acima da média de 50 dias,1000.0,1.0,0.05
+2026-12-11,momentum-2-1,COST,COMPRA,1048.88,1026.2057,1094.2286,2.0,0.55,preço 3.3% acima da média de 50 dias,1000.0,1.0,0.05
+2026-12-11,momentum-com-teto,COST,COMPRA,1048.88,1026.2057,1116.9028,3.0,0.55,"preço 3.3% acima da média de 50 dias, dentro do teto de 15%",1000.0,1.0,0.05
+2026-12-11,momentum-simples,COHR,COMPRA,255.83,217.4555,370.9535,3.0,0.55,preço 6.7% acima da média de 50 dias,1000.0,1.0,0.05
+2026-12-11,momentum-2-1,COHR,COMPRA,255.83,217.4555,332.579,2.0,0.55,preço 6.7% acima da média de 50 dias,1000.0,1.0,0.05
+2026-12-11,momentum-5-1,COHR,COMPRA,255.83,217.4555,447.7025,5.0,0.55,preço 6.7% acima da média de 50 dias,1000.0,1.0,0.05
+2026-12-11,momentum-com-teto,COHR,COMPRA,255.83,217.4555,370.9535,3.0,0.55,"preço 6.7% acima da média de 50 dias, dentro do teto de 15%",1000.0,1.0,0.05
