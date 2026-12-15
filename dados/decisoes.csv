@@ -1908,3 +1908,31 @@ data,agente,ticker,acao,preco_entrada,stop,alvo,racio,confianca,razao,valor_apos
 2026-12-11,momentum-2-1,COHR,COMPRA,255.83,217.4555,332.579,2.0,0.55,preço 6.7% acima da média de 50 dias,1000.0,1.0,0.05
 2026-12-11,momentum-5-1,COHR,COMPRA,255.83,217.4555,447.7025,5.0,0.55,preço 6.7% acima da média de 50 dias,1000.0,1.0,0.05
 2026-12-11,momentum-com-teto,COHR,COMPRA,255.83,217.4555,370.9535,3.0,0.55,"preço 6.7% acima da média de 50 dias, dentro do teto de 15%",1000.0,1.0,0.05
+2026-12-15,controlo-moeda-ao-ar,AAPL,COMPRA,329.73,321.4864,354.4609,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
+2026-12-15,contrarian,MSFT,COMPRA,428.73,410.6412,482.9964,3.0,0.55,preço 15.4% abaixo da média de 50 dias,1000.0,1.0,0.05
+2026-12-15,controlo-sempre-compra,MSFT,COMPRA,428.73,410.6412,482.9964,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-15,controlo-moeda-ao-ar,MSFT,COMPRA,428.73,410.6412,482.9964,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
+2026-12-15,contrarian,JPM,COMPRA,290.18,281.6769,315.6893,3.0,0.55,preço 11.6% abaixo da média de 50 dias,1000.0,1.0,0.05
+2026-12-15,controlo-sempre-compra,JPM,COMPRA,290.18,281.6769,315.6893,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-15,controlo-moeda-ao-ar,JPM,COMPRA,290.18,281.6769,315.6893,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
+2026-12-15,contrarian,BAC,COMPRA,43.835,42.7073,47.2182,3.0,0.55,preço 11.3% abaixo da média de 50 dias,1000.0,1.0,0.05
+2026-12-15,controlo-sempre-compra,BAC,COMPRA,43.835,42.7073,47.2182,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-15,momentum-2-1,MA,COMPRA,647.625,630.1037,682.6676,2.0,0.55,preço 1.4% acima da média de 50 dias,1000.0,1.0,0.05
+2026-12-15,contrarian,PFE,COMPRA,26.71,25.8308,29.3476,3.0,0.55,preço 6.9% abaixo da média de 50 dias,1000.0,1.0,0.05
+2026-12-15,controlo-sempre-compra,PFE,COMPRA,26.71,25.8308,29.3476,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-15,controlo-moeda-ao-ar,PFE,COMPRA,26.71,25.8308,29.3476,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
+2026-12-15,contrarian,XOM,COMPRA,148.76,143.7848,163.6855,3.0,0.55,preço 11.2% abaixo da média de 50 dias,1000.0,1.0,0.05
+2026-12-15,controlo-sempre-compra,XOM,COMPRA,148.76,143.7848,163.6855,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-15,contrarian,COP,COMPRA,124.79,120.2419,138.4344,3.0,0.55,preço 9.9% abaixo da média de 50 dias,1000.0,1.0,0.05
+2026-12-15,controlo-sempre-compra,COP,COMPRA,124.79,120.2419,138.4344,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-15,controlo-moeda-ao-ar,COP,COMPRA,124.79,120.2419,138.4344,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
+2026-12-15,momentum-simples,PEP,COMPRA,137.36,133.3906,149.2681,3.0,0.55,preço 1.1% acima da média de 50 dias,1000.0,1.0,0.05
+2026-12-15,momentum-2-1,PEP,COMPRA,137.36,133.3906,145.2987,2.0,0.55,preço 1.1% acima da média de 50 dias,1000.0,1.0,0.05
+2026-12-15,momentum-5-1,PEP,COMPRA,137.36,133.3906,157.2068,5.0,0.55,preço 1.1% acima da média de 50 dias,1000.0,1.0,0.05
+2026-12-15,momentum-com-teto,PEP,COMPRA,137.36,133.3906,149.2681,3.0,0.55,"preço 1.1% acima da média de 50 dias, dentro do teto de 15%",1000.0,1.0,0.05
+2026-12-15,controlo-sempre-compra,WMT,COMPRA,121.535,118.7524,129.8828,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-15,momentum-2-1,PG,COMPRA,172.72,169.8818,178.3963,2.0,0.55,preço 4.5% acima da média de 50 dias,1000.0,1.0,0.05
+2026-12-15,controlo-sempre-compra,PG,COMPRA,172.72,169.8818,181.2345,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-15,contrarian,BA,COMPRA,151.335,144.7977,170.947,3.0,0.55,preço 12.9% abaixo da média de 50 dias,1000.0,1.0,0.05
+2026-12-15,controlo-sempre-compra,BA,COMPRA,151.335,144.7977,170.947,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-15,controlo-moeda-ao-ar,DELL,COMPRA,302.89,257.9553,437.6942,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
