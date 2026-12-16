@@ -1936,3 +1936,9 @@ data,agente,ticker,acao,preco_entrada,stop,alvo,racio,confianca,razao,valor_apos
 2026-12-15,contrarian,BA,COMPRA,151.335,144.7977,170.947,3.0,0.55,preço 12.9% abaixo da média de 50 dias,1000.0,1.0,0.05
 2026-12-15,controlo-sempre-compra,BA,COMPRA,151.335,144.7977,170.947,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
 2026-12-15,controlo-moeda-ao-ar,DELL,COMPRA,302.89,257.9553,437.6942,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
+2026-12-14,controlo-sempre-compra,AAPL,COMPRA,332.67,324.3368,357.6696,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-14,controlo-moeda-ao-ar,MS,COMPRA,160.43,153.5238,181.1485,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
+2026-12-14,controlo-moeda-ao-ar,XOM,COMPRA,151.23,146.1792,166.3825,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
+2026-12-14,momentum-simples,COST,COMPRA,1036.5601,1014.5862,1102.4819,3.0,0.55,preço 1.8% acima da média de 50 dias,1000.0,1.0,0.05
+2026-12-14,momentum-2-1,COST,COMPRA,1036.5601,1014.5862,1080.508,2.0,0.55,preço 1.8% acima da média de 50 dias,1000.0,1.0,0.05
+2026-12-14,momentum-com-teto,COST,COMPRA,1036.5601,1014.5862,1102.4819,3.0,0.55,"preço 1.8% acima da média de 50 dias, dentro do teto de 15%",1000.0,1.0,0.05
