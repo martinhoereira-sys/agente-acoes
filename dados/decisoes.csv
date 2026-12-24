@@ -2038,3 +2038,9 @@ data,agente,ticker,acao,preco_entrada,stop,alvo,racio,confianca,razao,valor_apos
 2026-12-21,momentum-2-1,RDDT,COMPRA,113.44,108.005,124.31,2.0,0.55,preço 2.3% acima da média de 50 dias,1000.0,1.0,0.05
 2026-12-21,momentum-5-1,RDDT,COMPRA,113.44,108.005,140.6151,5.0,0.55,preço 2.3% acima da média de 50 dias,1000.0,1.0,0.05
 2026-12-21,momentum-com-teto,RDDT,COMPRA,113.44,108.005,129.745,3.0,0.55,"preço 2.3% acima da média de 50 dias, dentro do teto de 15%",1000.0,1.0,0.05
+2026-12-23,momentum-simples,COST,COMPRA,1046.5699,1021.3279,1122.2959,3.0,0.55,preço 1.2% acima da média de 50 dias,1000.0,1.0,0.05
+2026-12-23,momentum-2-1,COST,COMPRA,1046.5699,1021.3279,1097.0539,2.0,0.55,preço 1.2% acima da média de 50 dias,1000.0,1.0,0.05
+2026-12-23,momentum-5-1,COST,COMPRA,1046.5699,1021.3279,1172.78,5.0,0.55,preço 1.2% acima da média de 50 dias,1000.0,1.0,0.05
+2026-12-23,momentum-com-teto,COST,COMPRA,1046.5699,1021.3279,1122.2959,3.0,0.55,"preço 1.2% acima da média de 50 dias, dentro do teto de 15%",1000.0,1.0,0.05
+2026-12-23,controlo-moeda-ao-ar,DIS,COMPRA,134.94,131.3725,145.6425,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
+2026-12-23,momentum-2-1,T,COMPRA,24.18,23.5505,25.4391,2.0,0.55,preço 7.9% acima da média de 50 dias,1000.0,1.0,0.05
