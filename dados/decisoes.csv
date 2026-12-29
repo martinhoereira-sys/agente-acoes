@@ -2067,3 +2067,6 @@ data,agente,ticker,acao,preco_entrada,stop,alvo,racio,confianca,razao,valor_apos
 2026-12-24,momentum-5-1,SMCI,COMPRA,27.68,24.9561,41.2996,5.0,0.55,preço 1.1% acima da média de 50 dias,1000.0,1.0,0.05
 2026-12-24,momentum-com-teto,SMCI,COMPRA,27.68,24.9561,35.8518,3.0,0.55,"preço 1.1% acima da média de 50 dias, dentro do teto de 15%",1000.0,1.0,0.05
 2026-12-24,controlo-sempre-compra,HOOD,COMPRA,76.64,69.8367,97.05,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-28,controlo-sempre-compra,MU,COMPRA,746.26,667.466,982.6419,3.0,0.5,controlo: compra sempre,1000.0,1.0,0.05
+2026-12-28,controlo-moeda-ao-ar,MU,COMPRA,746.26,667.466,982.6419,3.0,0.5,controlo: moeda ao ar,1000.0,1.0,0.05
+2026-12-28,contrarian,HOOD,COMPRA,73.83,67.1689,93.8133,3.0,0.55,preço 5.4% abaixo da média de 50 dias,1000.0,1.0,0.05
